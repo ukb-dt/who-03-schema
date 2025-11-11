@@ -46,4 +46,4 @@ Lightweight & legible. Here’s an **ASCII-style system diagram** that captures 
 
 ---
 
-Would you like me to produce a **slightly denser version** — one that adds the THC pharmacokinetic and AI-stack analogies (still text-only, single-screen readable)? It would show how *route of entry* and *rate control* map to AI deployment across WHO-India.
+Would you like me to produce a **slightly [denser](https://ukb-dt.github.io/who-03-schema-00/) version** — one that adds the THC pharmacokinetic and AI-stack analogies (still text-only, single-screen readable)? It would show how *route of entry* and *rate control* map to AI deployment across WHO-India.
